@@ -26,10 +26,10 @@ S = salidas posibles
 
 // Lee el txt donde viene el autómata con sus respectivas reglas.
 void leer_txt() {
-    FILE *archivo = fopen("automata.txt", "r");
+    FILE *archivo = fopen("automata3.txt", "r");
 
     if (archivo == NULL) {
-        printf("Error al abrir automata.txt\n");
+        printf("Error al abrir automata2.txt\n");
         return;
     }
 
@@ -151,7 +151,6 @@ void explorar(const char *cadena, int pos, int estado_idx) {
     int simbolo_idx = obtener_simbolo(simbolo_str);
     
     if (simbolo_idx == -1) {
-        printf("Cadena con caracteres que no pertenecen al alfabeto.\n");
         return;
     }
 
