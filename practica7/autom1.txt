@@ -1,0 +1,14 @@
+q0,q1,q2,q3,q4,q5,q6,q7
+a,b
+q0
+q7
+q0,e,q1
+q0,e,q7
+q1,e,q2
+q1,e,q4
+q2,a,q3
+q4,b,q5
+q3,e,q6
+q5,e,q6
+q6,e,q7
+q6,e,q1
